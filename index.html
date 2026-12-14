@@ -9,152 +9,11 @@
 <meta property="og:title" content="MCS Concept – Voorzetrolluiken, voorzetscreens en voorzetraffstores">
 <meta property="og:description" content="Voorzetzonwering met Somfy-motor, gevoed door een zonnepaneel. Zonder breekwerk geplaatst in heel België.">
 <meta property="og:type" content="website">
+<meta property="og:url" content="https://mcsconcept.com/">
+<meta property="og:image" content="https://mcsconcept.com/img/hero.jpg">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23262b30'/%3E%3Ccircle cx='23' cy='9' r='5' fill='%23ffb000'/%3E%3Cpath d='M6 13h16M6 17h16M6 21h16M6 25h16' stroke='%23fff' stroke-width='2.2'/%3E%3C/svg%3E">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
-<style>
-:root{color-scheme:light dark;
---bg:light-dark(#ffffff,#16191c);--alt:light-dark(#f2f5f7,#1d2125);--card:light-dark(#ffffff,#22272b);
---ink:light-dark(#1f2428,#eef1f3);--soft:light-dark(#4d575e,#aeb7bd);--line:light-dark(#dfe5e9,#323a40);
---anth:#262b30;--sun:#ffb000;--sky:#4fa9e3;--sky2:#bde3fb;--wall:#f5f1e8}
-:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
-*{box-sizing:border-box;min-width:0}
-html{scroll-behavior:smooth;scroll-padding-top:76px}
-body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:clip}
-img,svg{max-width:100%;display:block}
-h1,h2,h3{font-family:Archivo,Inter,system-ui,sans-serif;line-height:1.08;margin:0 0 .5em}
-h1{font-size:clamp(34px,5vw,54px);font-weight:800}
-h2{font-size:clamp(28px,3.6vw,42px);font-weight:800}
-h3{font-size:21px;font-weight:600;line-height:1.25}
-p{margin:0 0 1em}
-a{color:inherit}
-.band{padding-block:clamp(48px,7vw,96px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
-.wrap{max-width:1240px;margin-inline:auto}
-.lead{font-size:18px;color:var(--soft);max-width:62ch}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:0 24px;border-radius:999px;font:600 16px Inter,sans-serif;text-decoration:none;border:2px solid transparent;cursor:pointer;transition:transform .15s,background .15s}
-.btn:hover{transform:translateY(-1px)}
-.btn.sun{background:var(--sun);color:#1f2428}
-.btn.sun:hover{background:#ffc233}
-.btn.ghost{border-color:currentColor;background:transparent}
-:focus-visible{outline:3px solid var(--sun);outline-offset:3px}
-
-/* header */
-header{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--anth) 94%,transparent);backdrop-filter:blur(8px);color:#fff}
-.bar{display:flex;align-items:center;gap:20px;min-height:68px}
-.logo{display:flex;align-items:center;gap:10px;text-decoration:none;font:800 21px Archivo,sans-serif;letter-spacing:-.01em}
-.logo small{font:500 13px Inter,sans-serif;opacity:.7;display:block;letter-spacing:0}
-nav.main{display:flex;gap:4px;margin-left:auto}
-nav.main a{text-decoration:none;padding:10px 12px;border-radius:8px;font-weight:500;font-size:15px;opacity:.9}
-nav.main a:hover{background:rgba(255,255,255,.1);opacity:1}
-.bar .btn{min-height:42px;padding:0 18px;font-size:15px}
-.menu{display:none;background:none;border:0;color:#fff;width:44px;height:44px;cursor:pointer}
-@media(max-width:980px){
- nav.main{position:absolute;top:68px;left:0;right:0;flex-direction:column;background:var(--anth);padding:8px 16px 18px;display:none;margin:0}
- nav.main.open{display:flex}
- nav.main a{padding:14px 12px;font-size:17px}
- .menu{display:block;margin-left:auto}
- .bar .btn{display:none}
-}
-@media(max-width:480px){.logo small{display:none}.bar{gap:10px}.logo{font-size:19px}}
-
-/* hero */
-.hero{position:relative;min-height:clamp(540px,82vh,780px);display:grid;align-items:center;color:#fff;
- background:linear-gradient(90deg,rgba(22,26,30,.9) 0%,rgba(22,26,30,.72) 38%,rgba(22,26,30,.15) 70%,rgba(22,26,30,0) 100%),url(img/hero.jpg) 62% center/cover no-repeat #3a4148}
-.hero .wrap{width:100%}
-.hero-text{max-width:600px}
-.hero h1{color:#fff}
-.hero .lead{color:#e1e6ea}
-.hero .btns{display:flex;flex-wrap:wrap;gap:12px;margin:28px 0 30px}
-.hero .btn.ghost{color:#fff}
-.chips{display:flex;flex-wrap:wrap;gap:10px;padding:0;margin:0;list-style:none}
-.chips li{display:flex;align-items:center;gap:8px;background:rgba(255,255,255,.14);backdrop-filter:blur(6px);border-radius:999px;padding:7px 14px 7px 10px;font-weight:600;font-size:14px;color:#fff}
-.chips svg{width:18px;height:18px}
-@media(max-width:860px){.hero{align-items:end;background:linear-gradient(180deg,rgba(22,26,30,.25) 0%,rgba(22,26,30,.8) 45%,rgba(22,26,30,.94) 100%),url(img/hero.jpg) 30% top/cover no-repeat #3a4148}}
-
-/* products */
-.head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:16px 40px;margin-bottom:40px}
-.head h2{max-width:20ch;margin:0}
-.head .lead{margin:0;max-width:52ch}
-.grid3{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:24px}
-.prod{background:var(--card);border:1px solid var(--line);border-radius:20px;overflow:hidden;display:flex;flex-direction:column}
-.prod .pic{background:linear-gradient(180deg,#cfeafc,#eef8ff);aspect-ratio:16/10;display:grid;place-items:center;padding:18px}
-.prod .pic{position:relative;overflow:hidden}
-.prod .pic svg{width:100%;height:100%}
-.prod .pic img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
-.prod .body{padding:24px 24px 28px;display:flex;flex-direction:column;flex:1}
-.tag{align-self:flex-start;font-size:13px;font-weight:600;background:#fff2cc;color:#6b4a00;padding:4px 10px;border-radius:999px;margin-bottom:12px}
-.prod p{color:var(--soft)}
-ul.ticks{list-style:none;padding:0;margin:4px 0 0;display:grid;gap:8px}
-ul.ticks li{position:relative;padding-left:28px}
-ul.ticks li::before{content:"";position:absolute;left:0;top:5px;width:18px;height:18px;border-radius:50%;background:var(--sun) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Cpath d='M5 10.5l3.2 3L15 7' fill='none' stroke='%231f2428' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/14px no-repeat}
-
-/* solar */
-.solar{background:var(--anth);color:#fff}
-.solar .lead{color:#c3ccd2}
-.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:0;counter-reset:s;margin-top:8px}
-.step{padding:28px 24px 8px 0;border-top:2px solid #3d454c;position:relative}
-.step::before{counter-increment:s;content:counter(s);position:absolute;top:-19px;left:0;width:36px;height:36px;border-radius:50%;background:var(--sun);color:#1f2428;font:800 17px Archivo,sans-serif;display:grid;place-items:center}
-.step h3{margin-top:10px}
-.step p{color:#c3ccd2;font-size:15.5px}
-.figs{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:24px;margin-top:56px;padding-top:40px;border-top:1px solid #3d454c}
-.fig b{display:block;font:800 clamp(40px,5vw,60px)/1 Archivo,sans-serif;color:var(--sun)}
-.fig span{color:#c3ccd2}
-
-/* benefits */
-.alt{background:var(--alt)}
-.ben{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:20px}
-.b{background:var(--card);border-radius:18px;padding:26px;border:1px solid var(--line)}
-.b .ic{width:48px;height:48px;border-radius:14px;background:#e3f2fd;display:grid;place-items:center;margin-bottom:16px}
-:root[data-theme=dark] .b .ic{background:#24435a}
-.b .ic svg{width:26px;height:26px}
-.b p{color:var(--soft);margin:0}
-
-/* process */
-.proc{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:12px;margin-top:8px}
-.pr{display:flex;gap:16px;align-items:flex-start;padding:22px;border-radius:16px;background:var(--alt)}
-.pr b{flex:none;width:44px;height:44px;border-radius:12px;background:var(--anth);color:var(--sun);display:grid;place-items:center;font:800 18px Archivo,sans-serif}
-:root[data-theme=dark] .pr b{background:#0e1113}
-.pr h3{font-size:18px;margin:0 0 4px}
-.pr p{margin:0;color:var(--soft);font-size:15px}
-
-/* faq */
-.faq{max-width:860px}
-details{border-bottom:1px solid var(--line)}
-summary{list-style:none;cursor:pointer;padding:20px 40px 20px 0;font:600 18px/1.35 Inter,sans-serif;position:relative}
-summary::-webkit-details-marker{display:none}
-summary::after{content:"+";position:absolute;right:6px;top:14px;font:400 30px Inter,sans-serif;color:var(--soft);transition:transform .2s}
-details[open] summary::after{transform:rotate(45deg)}
-details p{color:var(--soft);padding-right:40px}
-
-/* contact */
-.contact{background:linear-gradient(180deg,var(--sky2),var(--sky));color:#0d2333}
-:root[data-theme=dark] .contact{background:linear-gradient(180deg,#8cc7ee,#2c7fbf)}
-.contact .wrap{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(28px,5vw,64px)}
-.contact .lead{color:#1d3a50}
-.info{list-style:none;padding:0;margin:28px 0 0;display:grid;gap:14px}
-.info li{display:flex;gap:14px;align-items:center;font-weight:500}
-.info span.i{flex:none;width:44px;height:44px;border-radius:50%;background:#fff;display:grid;place-items:center}
-.info svg{width:20px;height:20px}
-.info a{text-decoration:none}
-.info a:hover{text-decoration:underline}
-form{background:#fff;color:#1f2428;border-radius:22px;padding:clamp(22px,3vw,36px);display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;box-shadow:0 20px 50px rgba(13,35,51,.18)}
-form .full{grid-column:1/-1}
-label{display:grid;gap:6px;font-weight:600;font-size:14px}
-input,select,textarea{font:16px Inter,sans-serif;padding:12px 14px;min-height:48px;border:1.5px solid #cfd8de;border-radius:12px;background:#fff;color:#1f2428;width:100%}
-textarea{min-height:120px;resize:vertical}
-input:focus,select:focus,textarea:focus{border-color:var(--sky);outline:3px solid #bde3fb;outline-offset:0}
-form .btn{justify-self:start}
-.note{font-size:13px;color:#5b666d;margin:0;align-self:center}
-@media(max-width:860px){.contact .wrap{grid-template-columns:minmax(0,1fr)}}
-@media(max-width:520px){form{grid-template-columns:minmax(0,1fr)}}
-
-footer{background:var(--anth);color:#c3ccd2;font-size:14px}
-footer .wrap{display:flex;flex-wrap:wrap;gap:12px 32px;justify-content:space-between;align-items:center}
-footer .logo{color:#fff}
-footer p{margin:0}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn,summary::after{transition:none}}
-</style>
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
 
@@ -165,9 +24,10 @@ footer p{margin:0}
    <span>MCS Concept<small>Zonwering</small></span>
   </a>
   <nav class="main" id="nav">
-   <a href="#producten">Producten</a>
+   <a href="voorzetrolluiken.html">Rolluiken</a>
+   <a href="voorzetscreens.html">Screens</a>
+   <a href="voorzetraffstores.html">Raffstores</a>
    <a href="#zonne-energie">Zonne-energie</a>
-   <a href="#voordelen">Voordelen</a>
    <a href="#faq">FAQ</a>
    <a href="#contact">Contact</a>
   </nav>
@@ -230,7 +90,7 @@ footer p{margin:0}
     </div>
     <div class="body">
      <span class="tag">Voorzet · zonne-energie</span>
-     <h3>Voorzetrolluiken op zonne-energie</h3>
+     <h3><a href="voorzetrolluiken.html">Voorzetrolluiken op zonne-energie</a></h3>
      <p>Het voorzetrolluik komt aan de buitenkant vóór het raam, met de kast tegen de gevel. Een compact zonnepaneel op die kast laadt een batterij op die de Somfy-motor voedt: er komt geen enkele kabel binnenshuis.</p>
      <ul class="ticks">
       <li>Montage vóór het raam, zonder breekwerk</li>
@@ -238,6 +98,7 @@ footer p{margin:0}
       <li>Stille Somfy io-motor met zonnepaneel en batterij</li>
       <li>Werkt ook tijdens een stroomonderbreking</li>
      </ul>
+     <p class="more"><a class="btn ghost" href="voorzetrolluiken.html">Meer info</a></p>
     </div>
    </article>
 
@@ -258,7 +119,7 @@ footer p{margin:0}
     </div>
     <div class="body">
      <span class="tag">Voorzet · zonne-energie</span>
-     <h3>Voorzetscreens op zonne-energie</h3>
+     <h3><a href="voorzetscreens.html">Voorzetscreens op zonne-energie</a></h3>
      <p>De voorzetscreen hangt vóór het raam aan de gevel. Het doek loopt in zip-geleiders en houdt warmte en verblinding buiten, terwijl u naar buiten blijft kijken. Een zonnepaneel op de kast levert de stroom.</p>
      <ul class="ticks">
       <li>Montage vóór het raam, ideaal bij renovatie</li>
@@ -266,6 +127,7 @@ footer p{margin:0}
       <li>Somfy-motor op zonne-energie, optioneel met zonnesensor</li>
       <li>Screendoek in veel kleuren, slanke kast in RAL-kleur</li>
      </ul>
+     <p class="more"><a class="btn ghost" href="voorzetscreens.html">Meer info</a></p>
     </div>
    </article>
 
@@ -286,7 +148,7 @@ footer p{margin:0}
     </div>
     <div class="body">
      <span class="tag">Voorzet · buitenjaloezieën</span>
-     <h3>Voorzetraffstores</h3>
+     <h3><a href="voorzetraffstores.html">Voorzetraffstores</a></h3>
      <p>Buitenjaloezieën met kantelbare aluminium lamellen. Als voorzetmodel komen kast en geleiders vóór het raam, zodat ook bestaande ramen ermee uitgerust kunnen worden. U regelt licht en warmte heel nauwkeurig.</p>
      <ul class="ticks">
       <li>Montage vóór het raam, ook op bestaande ramen</li>
@@ -294,10 +156,12 @@ footer p{margin:0}
       <li>Somfy-motor, bediening met afstandsbediening of app</li>
       <li>Strakke architecturale look, RAL-kleur naar keuze</li>
      </ul>
+     <p class="more"><a class="btn ghost" href="voorzetraffstores.html">Meer info</a></p>
     </div>
    </article>
 
   </div>
+  <div class="cta"><p>Twijfelt u welk product het best bij uw ramen past? We helpen u graag kiezen.</p><a class="btn sun" href="#contact">Offerte aanvragen</a></div>
  </div>
 </section>
 
@@ -392,59 +256,66 @@ footer p{margin:0}
     <span>Gemeente</span>
     <input id="f-city" name="city" autocomplete="address-level2">
    </label>
-   <label class="full">
-    <span>Gewenst product</span>
-    <select id="f-prod" name="product">
-     <option>Voorzetrolluiken op zonne-energie</option>
-     <option>Voorzetscreens op zonne-energie</option>
-     <option>Voorzetraffstores</option>
-     <option>Meerdere producten / weet ik nog niet</option>
-    </select>
-   </label>
+   <fieldset class="full pick">
+    <legend>Gewenste producten <small>(u mag er meerdere aanduiden)</small></legend>
+    <label><input type="checkbox" name="product" value="Voorzetrolluiken op zonne-energie"><img src="img/rolluik.jpg" alt="" loading="lazy" onerror="this.style.visibility='hidden'"><span>Voorzetrolluiken</span></label>
+    <label><input type="checkbox" name="product" value="Voorzetscreens op zonne-energie"><img src="img/screen.jpg" alt="" loading="lazy" onerror="this.style.visibility='hidden'"><span>Voorzetscreens</span></label>
+    <label><input type="checkbox" name="product" value="Voorzetraffstores"><img src="img/raffstore.jpg" alt="" loading="lazy" onerror="this.style.visibility='hidden'"><span>Voorzetraffstores</span></label>
+    <label><input type="checkbox" name="product" value="Weet ik nog niet"><b class="q" aria-hidden="true">?</b><span>Weet ik nog niet</span></label>
+   </fieldset>
    <label class="full">
     <span>Uw bericht</span>
     <textarea id="f-msg" name="message" placeholder="Aantal ramen, geschatte afmetingen, gewenste termijn…"></textarea>
    </label>
    <button class="btn sun" type="submit">Aanvraag versturen</button>
    <p class="note" id="f-note">Uw e-mailprogramma opent met uw aanvraag al ingevuld.</p>
+   <p class="full privnote">We gebruiken uw gegevens enkel om uw aanvraag te beantwoorden en u een offerte te bezorgen. Meer hierover in onze <a href="privacy.html">privacyverklaring</a>.</p>
   </form>
  </div>
 </section>
 </main>
 
-<footer class="band" style="padding-block:32px">
+<footer class="band">
  <div class="wrap">
-  <a class="logo" href="#top">
-   <svg width="32" height="32" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#3a4148"/><circle cx="23" cy="9" r="5" fill="#ffb000"/><path d="M6 13h16M6 17h16M6 21h16M6 25h16" stroke="#fff" stroke-width="2.2"/></svg>
-   MCS Concept
-  </a>
-  <p>© <span id="year">2026</span> MCS Concept · <span>Btw</span> BE 0000.000.000</p>
-  <p>Somfy en TaHoma zijn gedeponeerde merken van Somfy SAS.</p>
+  <div class="fcols">
+   <div>
+    <a class="logo" href="index.html">
+     <svg width="32" height="32" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#3a4148"/><circle cx="23" cy="9" r="5" fill="#ffb000"/><path d="M6 13h16M6 17h16M6 21h16M6 25h16" stroke="#fff" stroke-width="2.2"/></svg>
+     MCS Concept
+    </a>
+    <p>Voorzetrolluiken, voorzetscreens en voorzetraffstores op maat, geplaatst in heel België.</p>
+   </div>
+   <div>
+    <h3>Bedrijfsgegevens</h3>
+    <!-- Wettelijk verplicht. Vervang alles wat in het geel staat door uw eigen gegevens en verwijder dan de <mark>-tags.
+         De RPR-regel is enkel nodig bij een vennootschap (BV, NV, CommV, …); bij een eenmanszaak mag die weg. -->
+    <p>MCS Concept <mark>rechtsvorm</mark><br>
+    Zetel: <mark>straat en nummer, postcode en gemeente</mark><br>
+    Ondernemingsnummer en btw: <mark>BE 0000.000.000</mark><br>
+    <mark>RPR ondernemingsrechtbank …</mark></p>
+   </div>
+   <div>
+    <h3>Contact</h3>
+    <p><a href="tel:+32470555555">+32 470 55 55 55</a><br>
+    <a href="mailto:info@mcs-concept.be">info@mcs-concept.be</a><br>
+    Plaatsing in heel België</p>
+   </div>
+   <div>
+    <h3>Info</h3>
+    <p><a href="voorzetrolluiken.html">Voorzetrolluiken</a><br>
+    <a href="voorzetscreens.html">Voorzetscreens</a><br>
+    <a href="voorzetraffstores.html">Voorzetraffstores</a><br>
+    <a href="privacy.html">Privacyverklaring</a></p>
+   </div>
+  </div>
+  <div class="fbot">
+   <p>© <span id="year">2026</span> MCS Concept</p>
+   <p>Foto’s © SC MADRUGADA COM SRL – Madrugada Group. Alle rechten voorbehouden. Gebruikt met toestemming.</p>
+   <p>Somfy en TaHoma zijn gedeponeerde merken van Somfy SAS.</p>
+  </div>
  </div>
 </footer>
 
-<script>
-{
-const EMAIL = 'info@mcs-concept.be';
-const LBL = {name:'Naam',tel:'Telefoon',email:'E-mail',city:'Gemeente',product:'Product',message:'Bericht'};
-
-const menu = document.getElementById('menu'), nav = document.getElementById('nav');
-menu.addEventListener('click',()=>{const o=nav.classList.toggle('open'); menu.setAttribute('aria-expanded',o)});
-nav.addEventListener('click',e=>{if(e.target.closest('a')){nav.classList.remove('open'); menu.setAttribute('aria-expanded',false)}});
-
-document.getElementById('year').textContent = new Date().getFullYear();
-
-const form = document.getElementById('form'), note = document.getElementById('f-note'), noteText = note.textContent;
-form.addEventListener('submit',e=>{
- e.preventDefault();
- const f = new FormData(form);
- const name = (f.get('name')||'').trim(), mail = (f.get('email')||'').trim();
- if(!name || !/^\S+@\S+\.\S+$/.test(mail)){note.textContent='Vul uw naam en een geldig e-mailadres in.'; note.style.color='#b42318'; return}
- note.style.color=''; note.textContent=noteText;
- const body = Object.keys(LBL).map(k=>LBL[k]+': '+(f.get(k)||'').toString().trim()).join('\n');
- location.href = 'mailto:'+EMAIL+'?subject='+encodeURIComponent('Offerteaanvraag – '+name)+'&body='+encodeURIComponent(body);
-});
-}
-</script>
+<script src="site.js"></script>
 </body>
 </html>
