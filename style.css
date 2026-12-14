@@ -222,3 +222,15 @@ form{color-scheme:light}
 .legal strong{color:var(--ink)}
 .legal mark{background:var(--sun);color:#1f2428;padding:1px 5px;border-radius:4px}
 .legal .upd{font-size:14px}
+
+/* fotogalerij op de productpagina's */
+.galh{margin:48px 0 16px}
+.gal{columns:3 240px;column-gap:14px}
+.gal a{display:block;margin-bottom:14px;border-radius:14px;overflow:hidden;break-inside:avoid;background:var(--alt)}
+.gal img{width:100%;height:auto;transition:transform .3s}
+.gal a:hover img{transform:scale(1.03)}
+@media(prefers-reduced-motion:reduce){.gal img{transition:none}}
+dialog.lb{border:0;padding:0;background:transparent;max-width:94vw;max-height:92vh;overflow:visible}
+dialog.lb::backdrop{background:rgba(10,12,14,.88)}
+dialog.lb img{max-width:94vw;max-height:92vh;width:auto;height:auto;border-radius:10px}
+dialog.lb button{position:absolute;top:-14px;right:-14px;width:44px;height:44px;border-radius:50%;border:0;background:#fff;color:#1f2428;font:700 22px/1 Inter,sans-serif;cursor:pointer}

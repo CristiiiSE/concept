@@ -22,4 +22,15 @@ form.addEventListener('submit',e=>{
  location.href = 'mailto:'+EMAIL+'?subject='+encodeURIComponent('Offerteaanvraag – '+name)+'&body='+encodeURIComponent(body);
 });
 }
+
+const gal = document.querySelectorAll('.gal a');
+if(gal.length && window.HTMLDialogElement){
+ const lb = document.createElement('dialog'); lb.className='lb';
+ lb.innerHTML='<img alt=""><button type="button" aria-label="Sluiten">×</button>';
+ document.body.append(lb);
+ const im = lb.querySelector('img');
+ lb.querySelector('button').addEventListener('click',()=>lb.close());
+ lb.addEventListener('click',e=>{if(e.target===lb) lb.close()});
+ gal.forEach(a=>a.addEventListener('click',e=>{e.preventDefault(); const i=a.querySelector('img'); im.src=a.href; im.alt=i.alt; lb.showModal()}));
+}
 }
