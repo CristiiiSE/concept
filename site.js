@@ -1,5 +1,5 @@
 {
-const EMAIL = 'info@mcs-concept.be';
+const EMAIL = 'mcs.info.be@gmail.com';
 const LBL = {name:'Naam',tel:'Telefoon',email:'E-mail',city:'Gemeente',product:'Producten',message:'Bericht'};
 
 const menu = document.getElementById('menu'), nav = document.getElementById('nav');
