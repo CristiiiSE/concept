@@ -67,3 +67,39 @@ if(box){
  setPlaying(playing);
 }
 }
+
+// inhoudstafel op de productpagina's: de sectie die nu in beeld is, wordt aangeduid
+{
+const toc = document.querySelector('.toc');
+if(toc){
+ const bar = toc.querySelector('.toc-s'), links = [...toc.querySelectorAll('ol a')];
+ const secs = links.map(a => document.getElementById(a.hash.slice(1)));
+ const wide = matchMedia('(min-width:1200px)');
+ const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+ let cur = -1, ticking = false;
+ const update = () => {
+  ticking = false;
+  const line = Math.min(innerHeight * .35, 300);
+  let n = -1;
+  secs.forEach((s,i) => { if(s.getBoundingClientRect().top <= line) n = i });
+  if(n === cur) return;
+  if(cur >= 0) links[cur].removeAttribute('aria-current');
+  cur = n;
+  if(n < 0) return;
+  links[n].setAttribute('aria-current','location');
+  // op smallere schermen: de actieve knop in de balk in beeld schuiven
+  if(!wide.matches) bar.scrollTo({left: links[n].offsetLeft - 24, behavior: reduce ? 'auto' : 'smooth'});
+ };
+ addEventListener('scroll', () => { if(!ticking){ ticking = true; requestAnimationFrame(update) } }, {passive:true});
+ addEventListener('resize', () => { if(cur >= 0) links[cur].removeAttribute('aria-current'); cur = -1; update() });
+ update();
+}
+}
+
+// WhatsApp-knop rechtsonder pas tonen als de bovenste foto uit beeld is
+{
+const wa = document.querySelector('.wa-float'), top = document.querySelector('.hero, .phero');
+if(wa && top && 'IntersectionObserver' in window){
+ new IntersectionObserver(([e]) => wa.classList.toggle('away', e.isIntersecting)).observe(top);
+}
+}

@@ -1,11 +1,10 @@
 /* lettertypes: zelf gehost, er gaat niets naar Google */
 @font-face{font-family:Archivo;font-style:normal;font-weight:100 900;font-display:swap;src:url(fonts/archivo.woff2) format('woff2')}
 @font-face{font-family:Inter;font-style:normal;font-weight:100 900;font-display:swap;src:url(fonts/inter.woff2) format('woff2')}
-:root{color-scheme:light dark;
---bg:light-dark(#ffffff,#16191c);--alt:light-dark(#f2f5f7,#1d2125);--card:light-dark(#ffffff,#22272b);
---ink:light-dark(#1f2428,#eef1f3);--soft:light-dark(#4d575e,#aeb7bd);--line:light-dark(#dfe5e9,#323a40);
+:root{color-scheme:light;
+--bg:#ffffff;--alt:#f2f5f7;--card:#ffffff;
+--ink:#1f2428;--soft:#4d575e;--line:#dfe5e9;
 --anth:#262b30;--sun:#ffb000;--sky:#4fa9e3;--sky2:#bde3fb;--wall:#f5f1e8}
-:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 html{scroll-behavior:smooth;scroll-padding-top:76px}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:clip}
@@ -36,7 +35,7 @@ nav.main a{text-decoration:none;padding:10px 12px;border-radius:8px;font-weight:
 nav.main a:hover{background:rgba(255,255,255,.1);opacity:1}
 .bar .btn{min-height:42px;padding:0 18px;font-size:15px}
 .menu{display:none;background:none;border:0;color:#fff;width:44px;height:44px;cursor:pointer}
-@media(max-width:980px){
+@media(max-width:1120px){
  nav.main{position:absolute;top:68px;left:0;right:0;flex-direction:column;background:var(--anth);padding:8px 16px 18px;display:none;margin:0}
  nav.main.open{display:flex}
  nav.main a{padding:14px 12px;font-size:17px}
@@ -119,15 +118,14 @@ ul.ticks li::before{content:"";position:absolute;left:0;top:5px;width:18px;heigh
 .step h3{margin-top:10px}
 .step p{color:#c3ccd2;font-size:15.5px}
 .figs{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:24px;margin-top:56px;padding-top:40px;border-top:1px solid #3d454c}
-.fig b{display:block;font:800 clamp(40px,5vw,60px)/1 Archivo,sans-serif;color:var(--sun)}
-.fig span{color:#c3ccd2}
+.fig b{display:block;font:800 26px/1.1 Archivo,sans-serif;color:var(--sun);margin-bottom:4px}
+.fig span{color:#c3ccd2;font-size:15.5px}
 
 /* benefits */
 .alt{background:var(--alt)}
 .ben{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:20px}
 .b{background:var(--card);border-radius:18px;padding:26px;border:1px solid var(--line)}
 .b .ic{width:48px;height:48px;border-radius:14px;background:#e3f2fd;display:grid;place-items:center;margin-bottom:16px}
-:root[data-theme=dark] .b .ic{background:#24435a}
 .b .ic svg{width:26px;height:26px}
 .b p{color:var(--soft);margin:0}
 
@@ -135,7 +133,6 @@ ul.ticks li::before{content:"";position:absolute;left:0;top:5px;width:18px;heigh
 .proc{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:12px;margin-top:8px}
 .pr{display:flex;gap:16px;align-items:flex-start;padding:22px;border-radius:16px;background:var(--alt)}
 .pr b{flex:none;width:44px;height:44px;border-radius:12px;background:var(--anth);color:var(--sun);display:grid;place-items:center;font:800 18px Archivo,sans-serif}
-:root[data-theme=dark] .pr b{background:#0e1113}
 .pr h3{font-size:18px;margin:0 0 4px}
 .pr p{margin:0;color:var(--soft);font-size:15px}
 
@@ -150,7 +147,6 @@ details p{color:var(--soft);padding-right:40px}
 
 /* contact */
 .contact{background:linear-gradient(180deg,var(--sky2),var(--sky));color:#0d2333}
-:root[data-theme=dark] .contact{background:linear-gradient(180deg,#8cc7ee,#2c7fbf)}
 .contact .wrap{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(28px,5vw,64px)}
 .contact .lead{color:#1d3a50}
 .info{list-style:none;padding:0;margin:28px 0 0;display:grid;gap:14px}
@@ -276,8 +272,6 @@ dialog.lb button{position:absolute;top:-14px;right:-14px;width:44px;height:44px;
 .facts b{display:block;font:800 clamp(26px,3vw,36px)/1.1 Archivo,sans-serif;margin-bottom:6px}
 .facts span{color:var(--soft);font-size:15px;line-height:1.45;display:block}
 .b .meta{display:block;font-size:14px;font-weight:600;color:#a36f00;margin:-4px 0 10px}
-:root[data-theme=dark] .b .meta{color:var(--sun)}
-@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .b .meta{color:var(--sun)}}
 .b ul.ticks{margin-top:14px;font-size:15.5px}
 .b > p + p{margin-top:.8em}
 .sw{display:flex;flex-wrap:wrap;gap:10px;padding:0;margin:14px 0 0;list-style:none}
@@ -320,3 +314,93 @@ h4.galsub{font:600 17px Inter,sans-serif;margin:28px 0 12px;color:var(--soft)}
 .wa-float span{display:none}
 @media(min-width:860px){.wa-float{padding:12px 20px 12px 14px}.wa-float span{display:inline}}
 @media(prefers-reduced-motion:reduce){.soc a,.socbtns a,.wa-float{transition:none}}
+
+/* inhoudstafel op de productpagina's: kaartje aan de zijkant op brede schermen, schuifbare balk onder de kop op smallere */
+.toc ol{list-style:none;margin:0;padding:0}
+.toc a{text-decoration:none}
+@media(max-width:1199px){
+ html:has(.toc){scroll-padding-top:132px}
+ .toc{position:sticky;top:68px;z-index:15;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+ .toc-s{position:relative;display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;padding:9px max(5vw,16px);mask-image:linear-gradient(90deg,transparent,#000 16px,#000 calc(100% - 28px),transparent)}
+ .toc-s::-webkit-scrollbar{display:none}
+ .toc-t{display:none}
+ .toc ol{display:flex;gap:6px;flex:none}
+ .toc ol a{display:flex;align-items:center;min-height:38px;padding:0 15px;border-radius:999px;background:var(--alt);color:var(--soft);font-weight:500;font-size:14.5px;white-space:nowrap;transition:background .15s,color .15s}
+ .toc ol a:hover{color:var(--ink)}
+ .toc ol a[aria-current]{background:var(--ink);color:var(--bg)}
+ .toc .toc-cta{flex:none;min-height:38px;padding:0 16px;font-size:14.5px;white-space:nowrap}
+}
+@media(min-width:1200px){
+ /* --t breedte van het kaartje, --g tussenruimte, --c breedte van de inhoud, --l linkermarge van de inhoud;
+    op zeer brede schermen blijft de inhoud gecentreerd en staat het kaartje ernaast */
+ .tocs{--t:200px;--g:36px;--p:max(5vw,16px);
+  --c:min(1240px,100% - 2*var(--p) - var(--t) - var(--g));
+  --l:max(var(--p),min((100% - var(--c))/2,100% - var(--p) - var(--t) - var(--g) - var(--c)));
+  display:grid;grid-template-columns:minmax(0,1fr)}
+ .tocs>*{grid-area:1/1}
+ .tocc .band{padding-left:var(--l);padding-right:calc(100% - var(--l) - var(--c))}
+ .tocc .wrap{max-width:none}
+ .toc{position:sticky;top:88px;z-index:10;align-self:start;justify-self:start;width:var(--t);margin:clamp(48px,7vw,96px) 0 32px calc(var(--l) + var(--c) + var(--g));
+  max-height:calc(100vh - 120px);overflow-y:auto;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:18px 14px 14px;box-shadow:0 12px 32px rgba(20,26,30,.1)}
+ .toc-t{margin:0 0 10px 2px;font-size:14px;font-weight:600;color:var(--ink)}
+ .toc ol{border-left:2px solid var(--line)}
+ .toc ol a{display:block;margin-left:-2px;padding:6px 10px 6px 14px;border-left:2px solid transparent;color:var(--soft);font-size:14.5px;line-height:1.35;transition:color .15s,border-color .15s}
+ .toc ol a:hover{color:var(--ink)}
+ .toc ol a[aria-current]{color:var(--ink);font-weight:600;border-left-color:var(--sun)}
+ .toc .toc-cta{width:100%;min-height:42px;margin-top:16px;padding:0 14px;font-size:15px}
+}
+@media(prefers-reduced-motion:reduce){.toc ol a{transition:none}}
+
+/* telefoonnummer in de kop */
+.logo,nav.main a,.bar .btn{white-space:nowrap;flex:none}
+/* "Contact" alleen in het gsm-menu: op grotere schermen staat de knop "Offerte aanvragen" er al */
+@media(min-width:1121px){nav.main a.m-only{display:none}}
+.call{flex:none;display:flex;align-items:center;gap:8px;text-decoration:none;font-weight:600;font-size:15px;white-space:nowrap;padding:8px 4px}
+.call svg{width:18px;height:18px;flex:none}
+.call:hover span{text-decoration:underline}
+@media(max-width:1319px){.call span{display:none}.call{width:44px;height:44px;justify-content:center;padding:0;border-radius:50%;border:1.5px solid rgba(255,255,255,.35)}}
+@media(max-width:1120px){.call{margin-left:auto}.menu{margin-left:2px}}
+
+/* zonnepaneel op de kast, homepagina */
+figure.pv{margin:0 0 56px}
+figure.pv img{width:100%;height:auto;aspect-ratio:5/2;object-fit:cover;object-position:center 35%;border-radius:20px}
+figure.pv figcaption{margin-top:12px;color:#c3ccd2;font-size:15px}
+@media(max-width:600px){figure.pv img{aspect-ratio:3/2;object-position:40% center;border-radius:16px}}
+
+/* vergelijking van de drie producten */
+.cmp{margin-top:56px}
+.cmp h3{font-size:clamp(22px,2.4vw,26px);margin-bottom:16px}
+.cmp table{width:100%;border-collapse:collapse;table-layout:fixed;font-size:16px}
+.cmp col.l{width:28%}
+.cmp thead th{font:700 18px/1.25 Archivo,Inter,sans-serif;text-align:left;padding:0 12px 12px 0;border-bottom:2px solid var(--ink)}
+.cmp thead th a{text-decoration:none}
+.cmp thead th a:hover{text-decoration:underline}
+.cmp thead td{border-bottom:2px solid var(--ink)}
+.cmp tbody th{text-align:left;font-weight:600;padding:13px 16px 13px 0;vertical-align:top}
+.cmp tbody td{color:var(--soft);padding:13px 12px 13px 0;vertical-align:top}
+.cmp tbody tr{border-bottom:1px solid var(--line)}
+.cmp .small{margin:12px 0 0}
+/* gsm: per rij eerst de vraag over de volle breedte, daaronder de drie antwoorden in kolommen */
+@media(max-width:600px){
+ .cmp table,.cmp thead,.cmp tbody{display:block;font-size:15px}
+ .cmp colgroup,.cmp thead td{display:none}
+ .cmp tr{display:grid;grid-template-columns:repeat(3,minmax(0,1fr))}
+ .cmp thead th{font-size:16px;padding:0 10px 10px 0}
+ .cmp tbody th{grid-column:1/-1;padding:14px 0 4px}
+ .cmp tbody td{padding:0 10px 14px 0}
+}
+
+/* voordelen met een icoon: open lijst in plaats van kaartjes */
+.ben:has(> .b > .ic){gap:28px 40px}
+.b:has(> .ic){background:none;border:0;border-top:1px solid var(--line);border-radius:0;padding:22px 0 0 64px;position:relative}
+.alt .b:has(> .ic){border-top-color:#d3dbe0}
+.b:has(> .ic) .ic{position:absolute;left:0;top:24px;margin:0}
+.b:has(> .ic) h3{margin-bottom:6px}
+
+/* op de gsm volstaat de vergelijking; de opsommingen op de productkaarten vallen weg */
+@media(max-width:600px){.prod ul.ticks{display:none}}
+
+/* WhatsApp-knop verschijnt pas onder de bovenste foto, die heeft al een WhatsApp-knop */
+.wa-float{transition:transform .15s,background .15s,opacity .25s,visibility 0s}
+.wa-float.away{opacity:0;visibility:hidden;transform:translateY(12px);transition:opacity .25s,transform .25s,visibility 0s .25s}
+@media(prefers-reduced-motion:reduce){.wa-float,.wa-float.away{transition:none}}
