@@ -34,3 +34,36 @@ if(gal.length && window.HTMLDialogElement){
  gal.forEach(a=>a.addEventListener('click',e=>{e.preventDefault(); const i=a.querySelector('img'); im.src=a.href; im.alt=i.alt; lb.showModal()}));
 }
 }
+
+// diavoorstelling in de hero van de homepagina
+{
+const box = document.querySelector('.hero .slides');
+if(box){
+ const imgs = [...box.querySelectorAll('img')];
+ const dots = [...document.querySelectorAll('.hero-ctl .dots button')];
+ const pp = document.querySelector('.hero-ctl .pp');
+ const cap = document.querySelector('.hero-cap');
+ const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+ let cur = 0, timer = null, playing = !reduce;
+ const load = img => { if(img.dataset.src){ img.srcset = img.dataset.srcset; img.src = img.dataset.src; delete img.dataset.src } };
+ const show = n => {
+  n = (n + imgs.length) % imgs.length; if(n === cur) return;
+  load(imgs[n]);
+  imgs[cur].classList.remove('on'); dots[cur].setAttribute('aria-current','false');
+  cur = n;
+  imgs[cur].classList.add('on'); dots[cur].setAttribute('aria-current','true');
+  cap.textContent = imgs[cur].dataset.cap; cap.href = imgs[cur].dataset.href;
+ };
+ const start = () => { clearInterval(timer); if(playing) timer = setInterval(() => show(cur + 1), 6000) };
+ const setPlaying = p => {
+  playing = p; pp.classList.toggle('paused', !p);
+  pp.setAttribute('aria-label', p ? 'Diavoorstelling pauzeren' : 'Diavoorstelling afspelen');
+  start();
+ };
+ dots.forEach((d,i) => d.addEventListener('click', () => { show(i); start() }));
+ pp.addEventListener('click', () => setPlaying(!playing));
+ document.addEventListener('visibilitychange', () => document.hidden ? clearInterval(timer) : start());
+ addEventListener('load', () => imgs.forEach(load));
+ setPlaying(playing);
+}
+}
