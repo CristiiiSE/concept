@@ -234,3 +234,23 @@ dialog.lb{border:0;padding:0;background:transparent;max-width:94vw;max-height:92
 dialog.lb::backdrop{background:rgba(10,12,14,.88)}
 dialog.lb img{max-width:94vw;max-height:92vh;width:auto;height:auto;border-radius:10px}
 dialog.lb button{position:absolute;top:-14px;right:-14px;width:44px;height:44px;border-radius:50%;border:0;background:#fff;color:#1f2428;font:700 22px/1 Inter,sans-serif;cursor:pointer}
+
+/* extra productinfo: kerncijfers, kleurstalen, fotogroepen, Somfy-bediening */
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,210px),1fr));gap:14px;margin-top:28px}
+.facts div{background:var(--alt);border-radius:16px;padding:20px 22px}
+.alt .facts div{background:var(--card);border:1px solid var(--line)}
+.facts b{display:block;font:800 clamp(26px,3vw,36px)/1.1 Archivo,sans-serif;margin-bottom:6px}
+.facts span{color:var(--soft);font-size:15px;line-height:1.45;display:block}
+.b .meta{display:block;font-size:14px;font-weight:600;color:#a36f00;margin:-4px 0 10px}
+:root[data-theme=dark] .b .meta{color:var(--sun)}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .b .meta{color:var(--sun)}}
+.b ul.ticks{margin-top:14px;font-size:15.5px}
+.b > p + p{margin-top:.8em}
+.sw{display:flex;flex-wrap:wrap;gap:10px;padding:0;margin:14px 0 0;list-style:none}
+.sw li{display:flex;align-items:center;gap:9px;background:var(--card);border:1px solid var(--line);border-radius:999px;padding:7px 14px 7px 8px;font-size:15px;font-weight:500}
+.sw i{width:22px;height:22px;border-radius:50%;border:1px solid rgba(0,0,0,.18);flex:none}
+.small{font-size:14px;color:var(--soft)}
+h4.galsub{font:600 17px Inter,sans-serif;margin:28px 0 12px;color:var(--soft)}
+.pr b svg{width:22px;height:22px}
+.subh{margin:56px 0 20px}
+.ben.four,.proc.five{grid-template-columns:repeat(auto-fit,minmax(min(100%,210px),1fr))}
