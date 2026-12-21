@@ -74,6 +74,24 @@ nav.main a:hover{background:rgba(255,255,255,.1);opacity:1}
 .chips li{display:flex;align-items:center;gap:8px;background:rgba(255,255,255,.14);backdrop-filter:blur(6px);border-radius:999px;padding:7px 14px 7px 10px;font-weight:600;font-size:14px;color:#fff}
 .chips svg{width:18px;height:18px}
 @media(max-width:860px){.hero{align-items:end;padding-bottom:84px}.hero::after{background:linear-gradient(180deg,rgba(22,26,30,.25) 0%,rgba(22,26,30,.8) 45%,rgba(22,26,30,.94) 100%)}.slides img{object-position:var(--mpos,center top)}.hero-cap{display:none}}
+.only-sm{display:none}
+/* gsm: de foto staat bovenaan in haar eigen verhouding (niet ingezoomd), de tekst eronder */
+@media(max-width:600px){
+ .no-sm{display:none}.only-sm{display:inline}
+ .hero{display:block;min-height:0;padding:0 0 32px;background:var(--anth)}
+ .hero::after{display:none}
+ .slides{position:relative;inset:auto;aspect-ratio:3/2;background:#3a4148}
+ .slides::after{content:"";position:absolute;inset:auto 0 0;height:45%;pointer-events:none;background:linear-gradient(180deg,rgba(38,43,48,0),rgba(38,43,48,.75))}
+ .slides img,.slides img.on{object-position:center;transform:none}
+ .hero .wrap{padding:22px max(5vw,16px) 0}
+ .hero-ctl{top:calc(100vw * 2 / 3 - 46px);bottom:auto;left:max(5vw,16px);right:max(5vw,16px)}
+ .hero h1{font-size:clamp(26px,7.4vw,30px);margin-bottom:.4em;text-wrap:balance}
+ .hero .lead{font-size:16px;line-height:1.5;margin-bottom:0}
+ .hero .btns{flex-wrap:wrap;gap:10px;margin:20px 0 0}
+ .hero .btns .btn{flex:1 1 auto;min-height:46px;padding:0 18px;font-size:15px}
+ .hero .btns .btn.sun{flex-basis:100%}
+ .hero .chips{display:none}
+}
 
 /* products */
 .head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:16px 40px;margin-bottom:40px}
